@@ -1,0 +1,95 @@
+body {
+
+  background: #39546e;
+
+  font-family: 'Segoe UI', sans-serif;
+
+  -webkit-box-shadow: -5px 17px 26px 19px rgba(157,255,191,0.43); 
+  box-shadow: -5px 17px 26px 19px rgba(180, 209, 190, 0.43);
+
+
+}
+
+h3 {
+
+  color: #0d6efd;
+
+}
+
+/* La directive @media en CSS sert à appliquer des styles spécifiques selon les caractéristiques du périphérique */
+
+/* Ici, la taille de la police est reduite si l'ecran est inferieur a 768 pixel */
+
+@media (max-width: 768px) {
+
+  h2,
+
+  h3 {
+
+    font-size: 1.2rem;
+
+  }
+
+}
+
+
+
+/* Fond pour la colonne de gauche avec photo et informations de contact */
+
+.col-md-4 {
+
+  background-color: #082655;
+
+  color: #ffffff;
+
+  padding: 1.5rem;
+
+  border-radius: 10px;
+
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+
+}
+
+
+
+/* Texte contrasté pour titres et paragraphes dans la colonne gauche */
+
+.col-md-4 h2,
+
+.col-md-4 p {
+
+  color: #f4f7ff;
+
+}
+
+
+
+/* Fond pour la colonne de droite avec le contenu principal du CV */
+
+.col-md-8 {
+
+  background-color: #9bb4aa;
+
+  padding: 20px;
+
+  border-radius: 10px;
+
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+
+  border-left: 5px solid #1e36d1;
+  border: 7px solid rgba(34, 11, 138, 0.65);
+
+}
+
+
+
+/* Ajout d'espace et couleur pour les titres de section */
+
+.col-md-8 h3 {
+
+  margin-top: 20px;
+
+  color: #1e36d1;
+
+}
+
